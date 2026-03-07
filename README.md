@@ -1,3 +1,4 @@
+![Bangalorescape](scape.png)
 # 🌍 Bangalore Escape — Travel Guide Web Application
 
 ![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
